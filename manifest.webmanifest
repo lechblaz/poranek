@@ -1,0 +1,12 @@
+{
+  "name": "Poranek",
+  "short_name": "Poranek",
+  "lang": "pl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "icons": [
+    { "src": "icon.png", "type": "image/png", "sizes": "180x180" },
+    { "src": "icon.svg", "type": "image/svg+xml", "sizes": "any" }
+  ]
+}
