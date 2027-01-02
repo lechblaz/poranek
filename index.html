@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self' blob:; style-src 'self'; img-src 'self' data: blob:; font-src 'self' data: blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'"
+    >
+    <meta name="referrer" content="no-referrer">
+    <meta name="color-scheme" content="light dark">
+    <meta name="robots" content="noindex">
+    <title>Poranek</title>
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="icon.png">
+    <link rel="preload" href="poltawski.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="jost.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="lock.css?ff73ca201536">
+    <script type="module" src="lock.js?28937702e886"></script>
+  </head>
+  <body>
+    <main class="lock">
+      <h1>Poranek</h1>
+      <section id="install" hidden>
+        <h2>Najpierw dodaj tę stronę do ekranu głównego</h2>
+        <ol role="list">
+          <li>
+            Przy adresie strony stuknij trzy kreski albo trzy kropki, a&nbsp;potem „Udostępnij”. Na&nbsp;starszym
+            iPhonie od razu stuknij kwadrat ze&nbsp;strzałką w&nbsp;górę.
+          </li>
+          <li>Przewiń listę w&nbsp;dół i&nbsp;wybierz „Do&nbsp;ekranu głównego”.</li>
+          <li>Jeśli widzisz „Otwórz jako aplikację www”, zostaw to włączone. Stuknij „Dodaj”.</li>
+          <li>Otwórz Poranek nową ikoną i&nbsp;tam wpisz hasło.</li>
+        </ol>
+        <button type="button" class="quiet">Otwórz tutaj, bez&nbsp;dodawania</button>
+      </section>
+      <form hidden>
+        <label for="passphrase">Hasło</label>
+        <input id="passphrase" type="password" autocomplete="current-password" required>
+        <button>Otwórz</button>
+      </form>
+      <p role="status"></p>
+      <button id="retry" type="button" hidden>Spróbuj ponownie</button>
+      <div class="dawn">
+        <svg class="rays opens" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+          <path class="far" d="M0 85L100 0V100H0Z"/>
+          <path class="coral" d="M0 85L100 46V100H0Z"/>
+          <path class="apricot" d="M0 85L100 60V100H0Z"/>
+          <path class="gold" d="M0 85L100 72.5V100H0Z"/>
+        </svg>
+      </div>
+    </main>
+  </body>
+</html>
